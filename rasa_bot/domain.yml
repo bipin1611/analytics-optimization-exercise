@@ -1,0 +1,28 @@
+version: "3.1"
+intents:
+  - greet
+  - goodbye
+  - symptom_check
+  - appointment_book
+  - appointment_cancel
+  - medication_query
+  - dosage_query
+  - insurance_query
+  - pharmacy_locator
+  - emergency_redirect
+  - chitchat
+  - fallback
+
+responses:
+  utter_greet:
+    - text: "Hi, I am MediAssist. How can I help you today?"
+  utter_goodbye:
+    - text: "Take care."
+  utter_emergency:
+    - text: "This sounds urgent. Connecting you to a clinician now."
+  utter_default:
+    - text: "Sorry, I did not catch that. Could you rephrase?"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
